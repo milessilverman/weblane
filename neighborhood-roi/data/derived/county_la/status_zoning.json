@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-11-03T17:09:14.852186+00:00",
+ "generated_at": "2026-12-04T06:59:03.159943+00:00",
  "sources": {
   "zoning": {
    "sources": {
-    "Los Angeles": "ok: 58,859 polygons from Zoning",
+    "Los Angeles": "ok: 58,860 polygons from Zoning",
     "Unincorporated LA County": "ok: 14,537 polygons from ZONE",
     "Long Beach": "failed: failed: https://gis.longbeach.gov/arcgis/rest/services/DevelopmentServices/Zoning/MapServer/0",
     "Glendale": "failed: failed: https://gis.glendaleca.gov/arcgis/rest/services/Zoning/MapServer/0",
@@ -61,12 +61,12 @@
    "scag_city_field": "CITY",
    "scag_parcels": 2481701,
    "scag_bgs_filled": 3137,
-   "polygons": 73864,
+   "polygons": 73865,
    "bgs_covered": 6581,
    "categories": {
     "single-family": 29910,
     "multifamily": 18216,
-    "commercial / mixed use": 14101,
+    "commercial / mixed use": 14102,
     "open space / public": 4504,
     "industrial": 4255,
     "other": 1651,
@@ -74,7 +74,7 @@
     "agricultural": 8
    },
    "ok": true,
-   "seconds": 1957.8
+   "seconds": 2050.7
   }
  }
 }

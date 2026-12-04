@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-03T17:08:04.707114+00:00",
+ "generated_at": "2026-12-04T06:59:01.307795+00:00",
  "sources": {
   "parcels": {
    "fields": [
@@ -86,15 +86,15 @@
    ],
    "land_field": "Roll_LandValue",
    "area_field": "Shape.STArea()",
-   "vacant_all": 169545,
-   "vacant_small_urban": 62739,
+   "vacant_all": 169806,
+   "vacant_small_urban": 63000,
    "by_kind": {
-    "residential": 90359,
-    "other": 70251,
-    "commercial": 8935
+    "residential": 90578,
+    "other": 70283,
+    "commercial": 8945
    },
    "ok": true,
-   "seconds": 1102.1
+   "seconds": 1146.9
   }
  }
 }

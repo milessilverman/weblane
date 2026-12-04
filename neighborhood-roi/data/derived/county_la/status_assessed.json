@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-03T17:08:05.388974+00:00",
+ "generated_at": "2026-12-04T06:58:58.096439+00:00",
  "sources": {
   "assessed": {
    "all_fields": [
@@ -117,16 +117,16 @@
    ],
    "centroid_fields": true,
    "page": 1000,
-   "parcels": 2431633,
+   "parcels": 2432176,
    "roll_years": {
-    "2026.0": 2370774,
+    "2026.0": 2371302,
     "2025.0": 14
    },
-   "net_total": 2131983941525.0,
-   "tras": 10607,
-   "parcels_in_bg": 2431250,
+   "net_total": 2131897807168.0,
+   "tras": 10611,
+   "parcels_in_bg": 2431793,
    "ok": true,
-   "seconds": 799.8
+   "seconds": 927.3
   }
  }
 }

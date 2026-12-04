@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-04T05:06:37.062021+00:00",
+ "generated_at": "2026-12-04T07:00:09.974506+00:00",
  "sources": {
   "underused": {
    "parking lot_where": "UPPER(UseDescription) LIKE '%PARKING%'",
-   "parking lot_rows": 14523,
+   "parking lot_rows": 14581,
    "golf course_where": "UPPER(UseDescription) LIKE '%GOLF%'",
    "golf course_rows": 490,
    "vacant_where": "UseCode LIKE '%V' AND Shape.STArea() >= 21780",
-   "vacant_rows": 99531,
+   "vacant_rows": 99573,
    "lightly built commercial_where": "UseType IN ('Commercial','Industrial') AND Roll_ImpValue < Roll_LandValue * 0.2 AND Shape.STArea() >= 43560",
-   "lightly built commercial_rows": 8534,
-   "osm_features_on_sites": 34308,
-   "osm_cover_lots": 11559,
-   "osm_constr_lots": 870,
-   "cofo_rows": 108168,
+   "lightly built commercial_rows": 8604,
+   "osm_features_on_sites": 34331,
+   "osm_cover_lots": 11630,
+   "osm_constr_lots": 914,
+   "cofo_rows": 37296,
    "cofo_fields": [
     "cofo_number",
     "cofo_issue_date",
@@ -56,25 +56,25 @@
     "floor_area_l_a_building_code_definition",
     "census_tract"
    ],
-   "cofo_sites": 118,
+   "cofo_sites": 67,
    "_flood_share_error": "failed: https://dpw.gis.lacounty.gov/dpw/rest/services/FloodROWViewer/MapServer/0/query",
    "public_owner_sites": 0,
-   "owner_lookups": 54854,
-   "sites": 105420,
+   "owner_lookups": 54933,
+   "sites": 105526,
    "by_kind": {
-    "vacant": 98339,
-    "parking lot": 4628,
-    "lightly built commercial": 2083,
+    "vacant": 98378,
+    "parking lot": 4689,
+    "lightly built commercial": 2089,
     "golf course": 370
    },
    "acres_by_kind": {
     "golf course": 10911,
-    "lightly built commercial": 13860,
-    "parking lot": 4711,
-    "vacant": 1444303
+    "lightly built commercial": 13887,
+    "parking lot": 4820,
+    "vacant": 1445581
    },
    "ok": true,
-   "seconds": 1278.8
+   "seconds": 2959.0
   }
  }
 }

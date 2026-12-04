@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-04T05:05:54.762543+00:00",
+ "generated_at": "2026-12-04T06:59:41.308964+00:00",
  "sources": {
   "projects": {
    "lahd_rows": 616,
@@ -34,7 +34,7 @@
     "latitude",
     "geocoded_column"
    ],
-   "ladbs_new_rows": 12038,
+   "ladbs_new_rows": 12315,
    "ladbs_fields": [
     "permit_nbr",
     "primary_address",
@@ -54,7 +54,7 @@
     "use_desc",
     "submitted_date",
     "issue_date",
-    "du_changed",
+    "adu_changed",
     "square_footage",
     "status_desc",
     "status_date",
@@ -70,9 +70,9 @@
     "business_unit",
     "refresh_time",
     "geolocation",
-    "cofo_date",
-    "adu_changed",
     "hl",
+    "du_changed",
+    "cofo_date",
     "junior_adu"
    ],
    "apr_columns": [
@@ -146,8 +146,8 @@
     "STD_ADDRESS",
     "SCORE"
    ],
-   "apr_la_rows": 144216,
-   "boe_cip_rows": 1182,
+   "apr_la_rows": 144277,
+   "boe_cip_rows": 1190,
    "boe_fields": [
     "geometry",
     "ID",
@@ -185,17 +185,17 @@
     "TOOLTIP",
     "NLA_URL"
    ],
-   "total": 95581,
+   "total": 95905,
    "by_kind": {
-    "housing completed": 43427,
-    "housing permitted": 26936,
-    "housing approved": 11440,
-    "new ADU": 6015,
-    "new house": 4914,
-    "city capital project": 1182,
+    "housing completed": 43467,
+    "housing permitted": 26935,
+    "housing approved": 11446,
+    "new ADU": 6168,
+    "new house": 5021,
+    "city capital project": 1190,
     "affordable housing": 616,
-    "new building": 564,
-    "new apartments": 487
+    "new building": 569,
+    "new apartments": 493
    },
    "easements": 696,
    "known_sites": 75,
@@ -263,7 +263,7 @@
    "he_sites": 175336,
    "he_capacity": 265013.57952251995,
    "ok": true,
-   "seconds": 368.3
+   "seconds": 389.4
   }
  }
 }

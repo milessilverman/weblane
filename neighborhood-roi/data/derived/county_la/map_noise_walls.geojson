@@ -34,7 +34,7 @@
 { "type": "Feature", "properties": { }, "geometry": { "type": "LineString", "coordinates": [ [ -118.43016, 34.15526 ], [ -118.42707, 34.15547 ], [ -118.42312, 34.15633 ], [ -118.42146, 34.15655 ], [ -118.41723, 34.15657 ], [ -118.41485, 34.15637 ] ] } },
 { "type": "Feature", "properties": { }, "geometry": { "type": "LineString", "coordinates": [ [ -118.1687, 33.91188 ], [ -118.16544, 33.91204 ] ] } },
 { "type": "Feature", "properties": { }, "geometry": { "type": "LineString", "coordinates": [ [ -118.28197, 33.92458 ], [ -118.28194, 33.92507 ] ] } },
-{ "type": "Feature", "properties": { }, "geometry": { "type": "LineString", "coordinates": [ [ -118.28187, 33.92538 ], [ -118.28189, 33.92606 ], [ -118.28207, 33.92684 ] ] } },
+{ "type": "Feature", "properties": { }, "geometry": { "type": "LineString", "coordinates": [ [ -118.28187, 33.92538 ], [ -118.28189, 33.92606 ], [ -118.28207, 33.92685 ] ] } },
 { "type": "Feature", "properties": { }, "geometry": { "type": "LineString", "coordinates": [ [ -117.99152, 33.85636 ], [ -117.99414, 33.85635 ], [ -117.99541, 33.85643 ], [ -117.99617, 33.85662 ] ] } },
 { "type": "Feature", "properties": { }, "geometry": { "type": "LineString", "coordinates": [ [ -117.992, 33.85643 ], [ -117.98701, 33.85645 ] ] } },
 { "type": "Feature", "properties": { }, "geometry": { "type": "LineString", "coordinates": [ [ -118.07711, 33.91379 ], [ -118.07854, 33.91498 ], [ -118.0802, 33.91659 ], [ -118.08076, 33.91677 ] ] } },

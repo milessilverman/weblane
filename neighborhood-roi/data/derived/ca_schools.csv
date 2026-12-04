@@ -455,7 +455,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 04100410430090,Hearthstone,Butte County Office of Education,Butte,K-12 Schools (Public),39.525713,-121.5783,27.59,17.24
 04100416069256,Butte County Special Education,Butte County Office of Education,Butte,Special Education Schools (Public),39.512653,-121.55663,,
 04613820000000,No Data,Bangor Union Elementary,Butte,No Data,39.390904,-121.4074,57.69,32.08
-04613826002919,Bangor Union Elementary,Bangor Union Elementary,Butte,Elemen Schools In 1 School Dist. (Public),39.390904,-121.4074,57.69,32.08
+04613826002919,Bangor Union Elementary,Bangor Union Elementary,Butte,Elemen Schools In 1 School Dist. (Public),39.390846,-121.40798,57.69,32.08
 04614080000000,No Data,Biggs Unified,Butte,No Data,39.414988,-121.7038,37.72,20.85
 04614080430827,Biggs High,Biggs Unified,Butte,High Schools (Public),39.416091,-121.70642,53.85,10.26
 04614086002943,Biggs Elementary,Biggs Unified,Butte,Elementary Schools (Public),39.414988,-121.7038,32.52,16.35
@@ -589,7 +589,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 06100660630111,S. William Abel Academy,Colusa County Office of Education,Colusa,County Community,39.160044,-122.13647,23.08,0.0
 06615980000000,No Data,Colusa Unified,Colusa,No Data,39.210697,-122.01659,34.46,26.68
 06615980630012,Colusa Alternative High (Continuation),Colusa Unified,Colusa,Continuation High Schools,39.199237,-122.02091,0.0,9.09
-06615980630046,Colusa Alternative Home,Colusa Unified,Colusa,Alternative Schools of Choice,39.210701,-122.01657,42.86,21.43
+06615980630046,Colusa Alternative Home,Colusa Unified,Colusa,Alternative Schools of Choice,39.2002,-122.02023,42.86,21.43
 06615980631259,Colusa High,Colusa Unified,Colusa,High Schools (Public),39.2008,-122.0207,55.14,14.02
 06615986003495,James M. Burchfield Primary,Colusa Unified,Colusa,Elementary Schools (Public),39.207522,-122.00907,36.04,50.45
 06615986057152,George T. Egling Middle,Colusa Unified,Colusa,Intermediate/Middle Schools (Public),39.210483,-122.01397,30.42,24.77
@@ -672,7 +672,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 07616556119754,R. Paul Krey Elementary,Brentwood Union,Contra Costa,Elementary Schools (Public),37.918568,-121.73836,59.38,50.89
 07616630000000,No Data,Byron Union Elementary,Contra Costa,No Data,37.857008,-121.62878,51.86,43.69
 07616630130930,Vista Oaks Charter,Byron Union Elementary,Contra Costa,K-12 Schools (Public),38.129698,-121.30658,51.08,34.45
-07616630139667,Byron Institute for Independent Study,Byron Union Elementary,Contra Costa,Alternative Schools of Choice,37.90848,-121.6193,12.9,22.58
+07616630139667,Byron Institute for Independent Study,Byron Union Elementary,Contra Costa,Alternative Schools of Choice,37.877801,-121.6386,12.9,22.58
 07616636003669,Excelsior Middle,Byron Union Elementary,Contra Costa,Intermediate/Middle Schools (Public),37.878893,-121.64149,49.43,34.58
 07616636101943,Discovery Bay Elementary,Byron Union Elementary,Contra Costa,Elementary Schools (Public),37.900961,-121.59667,68.63,61.27
 07616636119838,Timber Point Elementary,Byron Union Elementary,Contra Costa,Elementary Schools (Public),37.908861,-121.61919,43.86,45.03
@@ -863,13 +863,13 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 07617966114094,Cesar E. Chavez Elementary,West Contra Costa Unified,Contra Costa,Elementary Schools (Public),37.94628,-122.35373,8.14,7.76
 07617966119515,Hercules Middle,West Contra Costa Unified,Contra Costa,Intermediate/Middle Schools (Public),37.99974,-122.25197,54.33,36.36
 07617966120885,Lovonya DeJean Middle,West Contra Costa Unified,Contra Costa,Intermediate/Middle Schools (Public),37.934215,-122.33687,10.0,4.08
-07618040000000,No Data,San Ramon Valley Unified,Contra Costa,No Data,37.812241,-121.97705,79.84,74.41
+07618040000000,No Data,San Ramon Valley Unified,Contra Costa,No Data,37.776137,-121.97293,79.84,74.41
 07618040102566,Hidden Hills Elementary,San Ramon Valley Unified,Contra Costa,Elementary Schools (Public),37.764172,-121.89321,75.99,79.29
 07618040108324,Windemere Ranch Middle,San Ramon Valley Unified,Contra Costa,Intermediate/Middle Schools (Public),37.75202,-121.90566,85.37,82.31
 07618040109173,Quail Run Elementary,San Ramon Valley Unified,Contra Costa,Elementary Schools (Public),37.761467,-121.91166,67.27,71.21
 07618040113118,Dougherty Valley High,San Ramon Valley Unified,Contra Costa,High Schools (Public),37.767646,-121.90229,84.4,78.99
 07618040113589,Live Oak Elementary,San Ramon Valley Unified,Contra Costa,Elementary Schools (Public),37.7535,-121.8962,72.03,77.97
-07618040114728,INFANT Pre,San Ramon Valley Unified,Contra Costa,Preschool,37.813355,-121.97718,,
+07618040114728,INFANT Pre,San Ramon Valley Unified,Contra Costa,Preschool,37.776137,-121.97293,,
 07618040116541,Gale Ranch Middle,San Ramon Valley Unified,Contra Costa,Intermediate/Middle Schools (Public),37.76919,-121.91042,84.71,79.31
 07618040119032,Creekside Elementary,San Ramon Valley Unified,Contra Costa,Elementary Schools (Public),37.79285,-121.88151,85.07,86.19
 07618040132902,Bella Vista Elementary,San Ramon Valley Unified,Contra Costa,Elementary Schools (Public),37.779927,-121.97801,73.65,76.69
@@ -2183,7 +2183,6 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 17640556107049,Middletown Middle,Middletown Unified,Lake,Intermediate/Middle Schools (Public),38.754299,-122.613,43.05,31.13
 17640556110761,Coyote Valley Elementary,Middletown Unified,Lake,Elementary Schools (Public),38.795163,-122.55881,53.24,50.94
 17769760000000,No Data,Upper Lake Unified,Lake,No Data,39.164201,-122.90138,19.09,14.38
-17769760123547,Upper Lake Adult Education,Upper Lake Unified,Lake,Adult Education Centers,39.165836,-122.90155,,
 17769761730050,Clover Valley High (Continuation),Upper Lake Unified,Lake,Continuation High Schools,39.165228,-122.90267,,
 17769761730175,Upper Lake Community Day,Upper Lake Unified,Lake,District Community Day Schools,39.164975,-122.90268,,
 17769761737006,Upper Lake High,Upper Lake Unified,Lake,High Schools (Public),39.164975,-122.90268,26.03,8.33
@@ -2684,7 +2683,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 19646340116822,Wilder's Preparatory Academy Charter Middle,Inglewood Unified,Los Angeles,Intermediate/Middle Schools (Public),33.974312,-118.35765,75.74,54.95
 19646340120303,ICEF Inglewood Elementary Charter Academy,Inglewood Unified,Los Angeles,Elementary Schools (Public),33.958058,-118.35492,52.55,44.39
 19646340162859,Iovine and Young Center Inglewood,Inglewood Unified,Los Angeles,High Schools (Public),33.96359,-118.35625,,
-19646341934215,Inglewood Adult,Inglewood Unified,Los Angeles,Adult Education Centers,33.956741,-118.36313,,
+19646341934215,Inglewood Adult,Inglewood Unified,Los Angeles,Adult Education Centers,33.960709,-118.36076,,
 19646341934231,Inglewood High,Inglewood Unified,Los Angeles,High Schools (Public),33.939657,-118.33363,34.62,4.92
 19646341934249,Inglewood Continuation High,Inglewood Unified,Los Angeles,Continuation High Schools,33.960696,-118.36076,10.26,0.0
 19646341996529,City Honors International Preparatory High,Inglewood Unified,Los Angeles,High Schools (Public),33.963561,-118.35618,78.26,31.88
@@ -2784,7 +2783,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 19647176015093,Studebaker Elementary,Little Lake City Elementary,Los Angeles,Elementary Schools (Public),33.925627,-118.10114,57.62,47.62
 19647176015101,William W. Orr Elementary,Little Lake City Elementary,Los Angeles,Elementary Schools (Public),33.921529,-118.08612,69.93,43.75
 19647250000000,No Data,Long Beach Unified,Los Angeles,No Data,33.828605,-118.21374,51.72,38.5
-19647250107458,Chavez Elementary,Long Beach Unified,Los Angeles,Elementary Schools (Public),33.770504,-118.18295,35.77,29.29
+19647250107458,Monarca Elementary,Long Beach Unified,Los Angeles,Elementary Schools (Public),33.770504,-118.18295,35.77,29.29
 19647250114603,Dooley Elementary,Long Beach Unified,Los Angeles,Elementary Schools (Public),33.848192,-118.19441,43.36,34.4
 19647250115535,Lindsey Academy,Long Beach Unified,Los Angeles,Intermediate/Middle Schools (Public),33.848346,-118.19873,37.1,21.3
 19647250127381,"Ernest S. McBride, Sr. High",Long Beach Unified,Los Angeles,High Schools (Public),33.829473,-118.09678,82.93,45.12
@@ -3002,7 +3001,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 19647330117895,Synergy Kinetic Academy,Los Angeles Unified,Los Angeles,Intermediate/Middle Schools (Public),34.015715,-118.24877,45.78,32.7
 19647330117903,KIPP Raices Academy,Los Angeles Unified,Los Angeles,Elementary Schools (Public),34.022971,-118.15613,44.8,56.56
 19647330117937,ICEF Vista Elementary Academy,Los Angeles Unified,Los Angeles,Elementary Schools (Public),33.99511,-118.41818,63.33,52.32
-19647330117952,ICEF Innovation Los Angeles Charter,Los Angeles Unified,Los Angeles,Elementary Schools (Public),33.997092,-118.29188,29.27,32.52
+19647330117952,ICEF Innovation Los Angeles Charter,Los Angeles Unified,Los Angeles,Elementary Schools (Public),33.997287,-118.29267,29.27,32.52
 19647330117978,Goethe International Charter,Los Angeles Unified,Los Angeles,Elementary Schools (Public),33.987312,-118.42225,61.41,49.68
 19647330119685,New Open World Academy K-12,Los Angeles Unified,Los Angeles,K-12 Schools (Public),34.057779,-118.29766,31.63,20.04
 19647330119693,UCLA Community K-12,Los Angeles Unified,Los Angeles,K-12 Schools (Public),34.059688,-118.29864,34.11,16.13
@@ -3097,7 +3096,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 19647330125096,Academy for Enriched Sciences,Los Angeles Unified,Los Angeles,Elementary Schools (Public),34.17514,-118.5153,81.08,78.38
 19647330125609,KIPP Philosophers Academy,Los Angeles Unified,Los Angeles,Intermediate/Middle Schools (Public),33.944269,-118.23677,23.22,12.13
 19647330125625,KIPP Scholar Academy,Los Angeles Unified,Los Angeles,Intermediate/Middle Schools (Public),33.983921,-118.28688,37.25,23.17
-19647330125864,Ednovate - USC Hybrid High College Prep,Los Angeles Unified,Los Angeles,High Schools (Public),34.01384,-118.29173,77.6,37.6
+19647330125864,Ednovate - USC Hybrid High College Prep,Los Angeles Unified,Los Angeles,High Schools (Public),34.013706,-118.29173,77.6,37.6
 19647330125989,STEM Academy at Bernstein High,Los Angeles Unified,Los Angeles,High Schools (Public),34.095061,-118.31392,60.39,25.32
 19647330126136,Math and Science College Preparatory,Los Angeles Unified,Los Angeles,High Schools (Public),34.032239,-118.319,61.48,25.93
 19647330126169,Equitas Academy #2,Los Angeles Unified,Los Angeles,Intermediate/Middle Schools (Public),34.057891,-118.28503,40.43,28.33
@@ -3205,7 +3204,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 19647330140111,Invictus Leadership Academy,Los Angeles Unified,Los Angeles,Elementary Schools (Public),33.998394,-118.30867,23.96,15.63
 19647330140129,Ednovate - South LA College Prep,Los Angeles Unified,Los Angeles,High Schools (Public),33.951805,-118.28797,51.06,12.63
 19647330140749,Citizens of the World Charter School East Valley,Los Angeles Unified,Los Angeles,Elementary Schools (Public),34.171429,-118.3954,58.82,56.41
-19647330141523,Virtual Academy of Business & Entrepreneurship,Los Angeles Unified,Los Angeles,Alternative Schools of Choice,34.197671,-118.53991,36.27,33.68
+19647330141523,Virtual Academy of Business & Entrepreneurship,Los Angeles Unified,Los Angeles,Alternative Schools of Choice,34.196116,-118.55681,36.27,33.68
 19647330141531,Virtual Academy of International Studies/Humanities (World Languages and Cultures),Los Angeles Unified,Los Angeles,Alternative Schools of Choice,34.223859,-118.40814,39.4,32.64
 19647330141549,Computer Science Virtual Academy,Los Angeles Unified,Los Angeles,Alternative Schools of Choice,33.996963,-118.32893,36.2,35.96
 19647330141556,Virtual Academy STEAM,Los Angeles Unified,Los Angeles,Alternative Schools of Choice,34.053944,-118.17781,40.25,39.44
@@ -5292,7 +5291,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 30103060133785,Oxford Preparatory Academy - Saddleback Valley,Orange County Department of Education,Orange,Elementary Schools (Public),33.629129,-117.70077,78.99,78.62
 30103060133983,Ednovate - Legacy College Prep.,Orange County Department of Education,Orange,High Schools (Public),33.75967,-117.84776,59.81,14.95
 30103060134056,Orange County Academy of Sciences and Arts,Orange County Department of Education,Orange,Elementary Schools (Public),33.535895,-117.69646,67.77,63.64
-30103060134239,Epic California Academy,Orange County Department of Education,Orange,K-12 Schools (Public),33.835368,-117.91327,46.92,45.47
+30103060134239,Epic California Academy,Orange County Department of Education,Orange,K-12 Schools (Public),33.795405,-117.89102,46.92,45.47
 30103060134288,Scholarship Prep - Orange County,Orange County Department of Education,Orange,Elementary Schools (Public),33.759698,-117.87825,40.57,32.14
 30103060134841,Orange County Workforce Innovation High,Orange County Department of Education,Orange,High Schools (Public),33.837906,-117.94187,25.76,4.48
 30103060134940,Citrus Springs Charter,Orange County Department of Education,Orange,K-12 Schools (Public),33.511615,-117.15768,48.92,33.19
@@ -5308,13 +5307,14 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 30103060165217,Magnolia Science Academy - Orange County,Orange County Department of Education,Orange,K-12 Schools (Public),33.85013,-117.92323,,
 30103060165225,Orange Springs Charter,Orange County Department of Education,Orange,K-12 Schools (Public),33.764866,-117.85087,,
 30103060165266,Sycamore Creek Community Charter II,Orange County Department of Education,Orange,K-12 Schools (Public),33.811091,-118.0572,,
-30103060165357,Orange County Academy of Sciences and Arts III,Orange County Department of Education,Orange,K-12 Schools (Public),33.564979,-117.72844,,
+30103060165357,Orange County Academy of Sciences and Arts III,Orange County Department of Education,Orange,K-12 Schools (Public),33.744196,-117.84074,,
 30103060165530,Ednovate â OC College Prep,Orange County Department of Education,Orange,High Schools (Public),33.744196,-117.84074,,
 30103060165639,NOVA Academy OC,Orange County Department of Education,Orange,K-12 Schools (Public),33.747652,-117.87308,,
 30103060165662,Orange County Prep - A Navigator School,Orange County Department of Education,Orange,K-12 Schools (Public),33.762263,-117.85144,,
 30103060165670,California Republic Leadership Academy Orange County,Orange County Department of Education,Orange,K-12 Schools (Public),33.609772,-117.73331,,
 30103060168328,Suncoast Charter,Orange County Department of Education,Orange,K-12 Schools (Public),33.663596,-117.87135,,
 30103060168369,California Online Public Schools Southern California,Orange County Department of Education,Orange,K-12 Schools (Public),33.478183,-117.67109,,
+30103060168658,Excel Academy OC,Orange County Department of Education,Orange,K-12 Schools (Public),33.647718,-117.7349,,
 30103063030426,ACCESS Juvenile Hall,Orange County Department of Education,Orange,Juvenile Court Schools,33.672989,-117.88108,5.56,1.33
 30103063030632,OCCS:CHEP/PCHS,Orange County Department of Education,Orange,Opportunity Schools,33.720042,-117.80389,58.59,28.87
 30103063030723,OCSA,Orange County Department of Education,Orange,High Schools (Public),33.754066,-117.8676,83.69,69.89
@@ -5765,7 +5765,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 30666700114736,Hector G. Godinez,Santa Ana Unified,Orange,High Schools (Public),33.723465,-117.90782,65.46,31.62
 30666700116582,Heroes Elementary,Santa Ana Unified,Orange,Elementary Schools (Public),33.751574,-117.88166,27.23,23.79
 30666700129437,Mitchell Child Development,Santa Ana Unified,Orange,Preschool,33.721695,-117.90981,,
-30666700135897,Advanced Learning Academy,Santa Ana Unified,Orange,Elementary Schools (Public),33.76632,-117.8628,51.58,28.8
+30666700135897,Advanced Learning Academy,Santa Ana Unified,Orange,K-12 Schools (Public),33.76632,-117.8628,51.58,28.8
 30666700165076,Santa Ana Virtual Academy,Santa Ana Unified,Orange,Alternative Schools of Choice,33.748484,-117.85055,,
 30666703030475,Dolores Huerta High,Santa Ana Unified,Orange,Continuation High Schools,33.718531,-117.86659,13.16,0.67
 30666703030491,Century High,Santa Ana Unified,Orange,High Schools (Public),33.730209,-117.85036,33.23,16.98
@@ -5809,7 +5809,6 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 30666706110183,Martin R. Heninger Elementary,Santa Ana Unified,Orange,Elementary Schools (Public),33.744421,-117.87175,30.77,16.7
 30666706113377,Martin Luther King Jr. Elementary,Santa Ana Unified,Orange,Elementary Schools (Public),33.734847,-117.88688,19.47,14.1
 30666706114631,Wallace R. Davis Elementary,Santa Ana Unified,Orange,Elementary Schools (Public),33.756886,-117.86392,32.09,24.87
-30666706115133,REACH Academy,Santa Ana Unified,Orange,District Community Day Schools,33.748484,-117.85055,6.25,6.25
 30666706115588,Raymond A. Villa Fundamental Intermediate,Santa Ana Unified,Orange,Intermediate/Middle Schools (Public),33.742632,-117.84945,32.52,11.36
 30666706115836,Romero-Cruz Academy,Santa Ana Unified,Orange,Elementary Schools (Public),33.749868,-117.90452,11.63,9.8
 30666706116917,Jim Thorpe Fundamental,Santa Ana Unified,Orange,Elementary Schools (Public),33.703491,-117.90248,47.71,38.87
@@ -6145,7 +6144,7 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 33103300125385,"Imagine Schools, Riverside County",Riverside County Office of Education,Riverside,Elementary Schools (Public),33.680571,-116.20767,35.89,23.38
 33103300128397,CBK Charter,Riverside County Office of Education,Riverside,County Community,33.978895,-117.38041,28.07,2.92
 33103300128777,Gateway College and Career Academy,Riverside County Office of Education,Riverside,High Schools (Public),33.971569,-117.38467,35.53,45.95
-33103300136168,Temecula International Academy,Riverside County Office of Education,Riverside,Elementary Schools (Public),33.546537,-117.12537,63.25,53.61
+33103300136168,Temecula International Academy,Riverside County Office of Education,Riverside,Elementary Schools (Public),33.509172,-117.09963,63.25,53.61
 33103300137497,Desert Edge,Riverside County Office of Education,Riverside,Adult Education Centers,33.910482,-116.86818,,
 33103300137836,Pivot Charter School Riverside,Riverside County Office of Education,Riverside,K-12 Schools (Public),33.890371,-117.56465,32.89,9.21
 33103300137851,Julia Lee Performing Arts Academy,Riverside County Office of Education,Riverside,Elementary Schools (Public),33.61945,-117.3105,42.0,22.8
@@ -7453,13 +7452,13 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 36678196036172,Corona Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.078657,-117.61538,52.85,43.01
 36678196036198,Richard Haynes Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.040981,-117.66179,38.82,29.05
 36678196036206,De Anza Middle,Ontario-Montclair,San Bernardino,Intermediate/Middle Schools (Public),34.04739,-117.64607,43.97,39.75
-36678196036214,Del Norte Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.073137,-117.62589,27.15,29.41
+36678196036214,Del Norte Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.074061,-117.62394,27.15,29.41
 36678196036222,Edison Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.085294,-117.64548,74.07,63.69
 36678196036230,El Camino Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.08142,-117.67957,43.93,35.62
 36678196036248,Elderberry Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.075162,-117.67478,43.77,47.6
 36678196036255,Euclid Language Academy,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.052283,-117.65116,34.92,29.78
 36678196036263,Hawthorne Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.083314,-117.66081,39.94,28.57
-36678196036271,Howard Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.052247,-117.7034,47.86,38.52
+36678196036271,Howard Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.053104,-117.70398,47.86,38.52
 36678196036289,Ray Wiltsey Middle,Ontario-Montclair,San Bernardino,Intermediate/Middle Schools (Public),34.070644,-117.62132,38.09,22.38
 36678196036297,Kingsley Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.066702,-117.68238,43.51,28.37
 36678196036305,Lehigh Elementary,Ontario-Montclair,San Bernardino,Elementary Schools (Public),34.068163,-117.70916,35.27,27.97
@@ -8584,7 +8583,6 @@ CDSCode,School,District,County,SOCType,lat,lon,ela_pct_met,math_pct_met
 37737910111468,San Elijo Elementary,San Marcos Unified,San Diego,Elementary Schools (Public),33.1,-117.1953,73.61,70.22
 37737910116467,Joli Ann Leichtag Elementary,San Marcos Unified,San Diego,Elementary Schools (Public),33.155513,-117.21079,43.34,49.32
 37737910131433,Double Peak,San Marcos Unified,San Diego,Elementary Schools (Public),33.106382,-117.16582,72.16,68.1
-37737910138222,Pivot Charter School - San Diego II,San Marcos Unified,San Diego,K-12 Schools (Public),33.124043,-117.20913,42.11,21.43
 37737913730215,Twin Oaks High,San Marcos Unified,San Diego,Continuation High Schools,33.179778,-117.1591,9.72,1.37
 37737913730793,Foothills High,San Marcos Unified,San Diego,Alternative Schools of Choice,33.180651,-117.15868,42.55,8.7
 37737913730918,San Marcos Adult,San Marcos Unified,San Diego,Adult Education Centers,33.178187,-117.15659,,

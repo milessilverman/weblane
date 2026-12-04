@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-11-03T17:07:19.676366+00:00",
+ "generated_at": "2026-12-04T06:59:49.159576+00:00",
  "sources": {
   "assets": {
    "bus_lanes_rows": 31,
    "ladwp_overhead_rows": 164182,
    "ladwp_underground_rows": 87583,
-   "streetlights": 222099,
+   "streetlights": 222137,
    "fire_polygons": 1128,
    "very_high": 288,
    "lausd_schools": 670,
    "low_green": 345,
-   "ev_stations": 6475,
-   "dc_fast_public": 675,
+   "ev_stations": 6674,
+   "dc_fast_public": 674,
    "ok": true,
-   "seconds": 259.2
+   "seconds": 159.6
   }
  }
 }

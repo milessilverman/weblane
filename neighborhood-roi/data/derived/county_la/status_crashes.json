@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-03T17:08:16.657113+00:00",
+ "generated_at": "2026-12-04T06:59:01.186886+00:00",
  "sources": {
   "crashes": {
    "candidates": [
@@ -15,13 +15,13 @@
     "ccrs / Crashes_2016",
     "ccrs / Crashes_2026"
    ],
-   "used_Crashes_2025": 117155,
-   "used_Crashes_2024": 240892,
-   "used_Crashes_2023": 359334,
-   "used_Crashes_2026": 446345,
-   "rows": 446345,
+   "used_Crashes_2025": 117259,
+   "used_Crashes_2024": 240996,
+   "used_Crashes_2023": 359438,
+   "used_Crashes_2026": 456967,
+   "rows": 456967,
    "ok": true,
-   "seconds": 19.8
+   "seconds": 40.9
   }
  }
 }

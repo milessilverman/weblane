@@ -87,7 +87,7 @@
 { "type": "Feature", "properties": { "name": "Lynwood" }, "geometry": { "type": "Point", "coordinates": [ -118.20997, 33.92489 ] } },
 { "type": "Feature", "properties": { "name": "Lakewood Boulevard" }, "geometry": { "type": "Point", "coordinates": [ -118.14064, 33.91308 ] } },
 { "type": "Feature", "properties": { "name": "Norwalk" }, "geometry": { "type": "Point", "coordinates": [ -118.10463, 33.91404 ] } },
-{ "type": "Feature", "properties": { "name": "Union Station" }, "geometry": { "type": "Point", "coordinates": [ -118.23477, 34.05591 ] } },
+{ "type": "Feature", "properties": { "name": "Union Station" }, "geometry": { "type": "Point", "coordinates": [ -118.23477, 34.05592 ] } },
 { "type": "Feature", "properties": { "name": "Maravilla" }, "geometry": { "type": "Point", "coordinates": [ -118.16815, 34.0333 ] } },
 { "type": "Feature", "properties": { "name": "Chinatown" }, "geometry": { "type": "Point", "coordinates": [ -118.23587, 34.06378 ] } },
 { "type": "Feature", "properties": { "name": "Mariachi Plaza" }, "geometry": { "type": "Point", "coordinates": [ -118.21908, 34.04748 ] } },
@@ -166,6 +166,7 @@
 { "type": "Feature", "properties": { "name": "Aviation/Century" }, "geometry": { "type": "Point", "coordinates": [ -118.37872, 33.94594 ] } },
 { "type": "Feature", "properties": { "name": "Fairplex" }, "geometry": { "type": "Point", "coordinates": [ -117.76784, 34.09586 ] } },
 { "type": "Feature", "properties": { "name": "Vista Canyon" }, "geometry": { "type": "Point", "coordinates": [ -118.434, 34.41297 ] } },
+{ "type": "Feature", "properties": { "name": "Rental Car Center" }, "geometry": { "type": "Point", "coordinates": [ -118.37473, 33.94969 ] } },
 { "type": "Feature", "properties": { "name": "La Verne/Fairplex" }, "geometry": { "type": "Point", "coordinates": [ -117.76811, 34.09723 ] } },
 { "type": "Feature", "properties": { "name": "San Dimas" }, "geometry": { "type": "Point", "coordinates": [ -117.80585, 34.10517 ] } },
 { "type": "Feature", "properties": { "name": "Glendora" }, "geometry": { "type": "Point", "coordinates": [ -117.86625, 34.13185 ] } },
@@ -184,6 +185,11 @@
 { "type": "Feature", "properties": { "name": "Wilshire/La Cienega" }, "geometry": { "type": "Point", "coordinates": [ -118.37573, 34.06566 ] } },
 { "type": "Feature", "properties": { "name": "Wilshire/La Cienega" }, "geometry": { "type": "Point", "coordinates": [ -118.37451, 34.06493 ] } },
 { "type": "Feature", "properties": { "name": null }, "geometry": { "type": "Point", "coordinates": [ -117.84321, 33.7431 ] } },
+{ "type": "Feature", "properties": { "name": "Terminals 1 & 7" }, "geometry": { "type": "Point", "coordinates": [ -118.39974, 33.94436 ] } },
+{ "type": "Feature", "properties": { "name": "Terminals 2, 5, & 6" }, "geometry": { "type": "Point", "coordinates": [ -118.40422, 33.94423 ] } },
+{ "type": "Feature", "properties": { "name": "Transit Center" }, "geometry": { "type": "Point", "coordinates": [ -118.37835, 33.94955 ] } },
+{ "type": "Feature", "properties": { "name": "Ground Transportation Center" }, "geometry": { "type": "Point", "coordinates": [ -118.38981, 33.94935 ] } },
+{ "type": "Feature", "properties": { "name": "TBIT, Terminals 3 & 4" }, "geometry": { "type": "Point", "coordinates": [ -118.40776, 33.94391 ] } },
 { "type": "Feature", "properties": { "name": "Anaheim Regional Transportation Intermodal Center" }, "geometry": { "type": "Point", "coordinates": [ -117.87755, 33.80328 ] } },
 { "type": "Feature", "properties": { "name": "Montclair" }, "geometry": { "type": "Point", "coordinates": [ -117.69578, 34.094 ] } },
 { "type": "Feature", "properties": { "name": "Montclair" }, "geometry": { "type": "Point", "coordinates": [ -117.69523, 34.09388 ] } },
@@ -195,6 +201,11 @@
 { "type": "Feature", "properties": { "name": "Wilshire/Fairfax" }, "geometry": { "type": "Point", "coordinates": [ -118.36203, 34.06351 ] } },
 { "type": "Feature", "properties": { "name": "Wilshire/La Cienega" }, "geometry": { "type": "Point", "coordinates": [ -118.37589, 34.06547 ] } },
 { "type": "Feature", "properties": { "name": "Wilshire/La Cienega" }, "geometry": { "type": "Point", "coordinates": [ -118.37443, 34.06525 ] } },
-{ "type": "Feature", "properties": { "name": null }, "geometry": { "type": "Point", "coordinates": [ -117.84326, 33.74308 ] } }
+{ "type": "Feature", "properties": { "name": null }, "geometry": { "type": "Point", "coordinates": [ -117.84326, 33.74308 ] } },
+{ "type": "Feature", "properties": { "name": "Terminals 1 & 7" }, "geometry": { "type": "Point", "coordinates": [ -118.40037, 33.94434 ] } },
+{ "type": "Feature", "properties": { "name": "Terminals 2, 5, & 6" }, "geometry": { "type": "Point", "coordinates": [ -118.40401, 33.94436 ] } },
+{ "type": "Feature", "properties": { "name": "Transit Center" }, "geometry": { "type": "Point", "coordinates": [ -118.37773, 33.94965 ] } },
+{ "type": "Feature", "properties": { "name": "Ground Transportation Center" }, "geometry": { "type": "Point", "coordinates": [ -118.38919, 33.94947 ] } },
+{ "type": "Feature", "properties": { "name": "TBIT, Terminals 3 & 4" }, "geometry": { "type": "Point", "coordinates": [ -118.40721, 33.94381 ] } }
 ]
 }
